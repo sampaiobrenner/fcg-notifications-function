@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="MongoDB.Driver" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Fcg.Notifications.Application\Fcg.Notifications.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Fcg.Notifications.UnitTests" />
+    <InternalsVisibleTo Include="Fcg.Notifications.IntegrationTests" />
+  </ItemGroup>
+
+</Project>

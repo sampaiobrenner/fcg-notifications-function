@@ -1,0 +1,11 @@
+{
+  "version": "2.0",
+  "logging": {
+    "logLevel": {
+      "default": "Warning",
+      "Function": "Information",
+      "Fcg": "Information",
+      "Host.Startup": "Information"
+    }
+  }
+}
