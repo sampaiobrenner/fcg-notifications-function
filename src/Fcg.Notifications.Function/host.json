@@ -5,7 +5,8 @@
       "default": "Warning",
       "Function": "Information",
       "Fcg": "Information",
-      "Host.Startup": "Information"
+      "Host.Startup": "Information",
+      "Microsoft.Azure.WebJobs.Script.Diagnostics.HealthChecks": "Error"
     }
   }
 }
